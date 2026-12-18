@@ -36,7 +36,7 @@
 - 💡 Enjoying hands-on projects that help me understand what interests me
 - 🎯 Goal: find the right direction and continue learning with consistency
 - 🤝 Open to **learning opportunities, collaborations and new perspectives**
-- 📫 Reach me at **[ishajamnal472@gmail.com(mailto:ishajamnal472@gmail.com)**
+- 📫 Reach me at **[ishajamnal472@gmail.com](mailto:ishajamnal472@gmail.com)**
 
 ---
 
